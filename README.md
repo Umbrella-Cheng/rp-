@@ -8,7 +8,7 @@
 | --- | --- |
 | [RP 参考规范](rules/rp-guidelines.md) | 主持规则、玩家权限、叙事与连续性 |
 | [张锦钰](characters/zhang-jinyu.md) | 玩家主角开局档案 v1.0 |
-| [陆令仪](characters/lu-lingyi.md) | 重要 NPC 开局档案 v1.0；姓名年龄暂定 |
+| [陆令仪](characters/lu-lingyi.md) | 重要 NPC 开局档案 v1.1；开局十七岁（已确认），姓名暂定 |
 | [煜朝总纲](world/dynasty.md) | 朝代、皇室、年代与政治体制 |
 | [五大家族](world/families.md) | 世家资源、王爵、皇亲及相互关系 |
 | [制度与礼法](world/institutions.md) | 官制、科举、财赋、司法、婚配 |
