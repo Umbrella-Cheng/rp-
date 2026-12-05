@@ -7,18 +7,15 @@
 | 文档 | 用途 |
 | --- | --- |
 | [RP 参考规范](rules/rp-guidelines.md) | 主持规则、玩家权限、叙事与连续性 |
-| [张锦钰](characters/zhang-jinyu.md) | 玩家主角开局档案 v1.5；开局二十二岁（已确认） |
+| [张锦钰](characters/zhang-jinyu.md) | 玩家主角开局档案 v1.6；开局二十二岁（已确认） |
 | [陆令仪](characters/lu-lingyi.md) | 重要 NPC 开局档案 v1.5；开局十八岁（已确认），姓名暂定 |
 | [煜朝总纲](world/dynasty.md) | 朝代、皇室、年代与政治体制 |
 | [五大家族](world/families.md) | 世家资源、王爵、皇亲及相互关系 |
 | [制度与礼法](world/institutions.md) | 官制、科举、财赋、司法、婚配 |
 | [地理与生活](world/geography.md) | 两京、江南、交通、物价、日常生活 |
-
 | [承宁九年旧案](world/chengning-nine-case.md) | 当堂指证、税案与通敌指控、责任及知情边界；含未公开信息 |
-
 | [承宁十年出生的孩子](characters/child-chengning-ten.md) | 独立家事背景 v1.2；乡间寄养及知情边界 |
-
-| [张锦钰家眷与私生活](characters/zhang-jinyu-household.md) | 三房妾室、别宅妇、两岁庶长子及家庭关系 |
+| [张锦钰家眷与私生活](characters/zhang-jinyu-household.md) | v1.1；沈清蘅、柳莺儿、许静姝、秦小满、张承安及家庭关系 |
 
 ## 史料参考
 
