@@ -4,8 +4,8 @@
 
 ## 世界设定
 
-- [剧情重置令](story/reset-v2.md)：已生效；旧线全部退出正式时间线，新版尚未开场。
-- [政治重构工作稿](world/politics-v2-draft.md)：重建顺序与旧档冲突；已完成事项见下列新版档案。
+- [剧情状态](story/reset-v2.md)：承宁十二年开局前。
+- [政治设定索引](world/politics-v2-draft.md)：政治史、官制与当朝人物。
 - [开国史与五王初封](world/founding-v2.md)：萧文远、四国归一、首代五王与功绩。
 - [太祖朝勋爵与开国八公](world/nobility-v2.md)：爵等、袭爵、盟书、王府特权与八公。
 - [太祖朝文武官制](world/institutions-founding-v2.md)：三省六部、九品、五军都督府、地方军政及财政。
