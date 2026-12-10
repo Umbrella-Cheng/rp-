@@ -12,6 +12,7 @@
 - [中央军队编制](world/central-army-v2.md)：十六卫、两司、五军直属及专项军队、折冲府、团练民兵和兵额统计口径（v1.1）。
 - [地方军政及行政区划](world/local-government-v2.md)：未特设部分直接依唐制，开国军府及军财权限（v1.1）。
 - [六帝编年与皇室谱系](world/imperial-chronology-v2.md)：太祖至承宁六帝名讳、年号、继统、政绩，承宁十二年为煜历120年（授权拟定 v1.0）。
+- [承宁朝皇室、五王八公及朝局](world/chengning-court-v2.md)：当前皇室储位、当代五王八公、张昭近亲谱系与承宁九年五王联合保人。
 - [高宗改制与明宗继统](world/gaozong-mingzong-reforms-v2.md)：宋式机构增设、齐王继位与新旧官制叠加、冗官冗员。
 
 旧版[阶段存档001](story/001-wedding-checkpoint.md)与[21轮对话实录](story/2026-12-05-transcript.md)仅供历史查阅，不用于续演。下列人物及世界档案保留原始资料，但其婚后状态、爵位冲突、陆父旧名官职等以重置令和政治工作稿的说明为准；政治框架定稿后再逐项同步。
@@ -21,18 +22,18 @@
 | 文档 | 用途 |
 | --- | --- |
 | [RP 参考规范](rules/rp-guidelines.md) | 主持规则、玩家权限、叙事与连续性 |
-| [张锦钰](characters/zhang-jinyu.md) | 玩家主角开局档案 v1.6；开局二十二岁（已确认） |
+| [张昭](characters/zhang-jinyu.md) | 玩家主角原档兼新版更名与旧案修订；二十二岁 |
 | [陆令仪](characters/lu-lingyi.md) | 重要 NPC 开局档案 v1.5；开局十八岁（已确认），陆令仪姓名已在正式RP中使用 |
 | [张氏宗亲](characters/zhang-clan.md) | 张怀、西宁王张钧、王妃裴淑和、张振及王府宗支 |
-| [陆氏母家](characters/lu-clan.md) | 陆崇礼、母亲、三位兄长、皇后与青黛 |
+| [陆氏母家](characters/lu-clan.md) | 陆长庆、母亲、三位兄长、皇后与青黛 |
 | [军政体系](world/military-government.md) | 两支王府、扬州大都督府、楚州、西陲军镇及军政差遣 |
 | [煜朝总纲](world/dynasty.md) | 朝代、皇室、年代与政治体制 |
 | [五大家族](world/families.md) | 世家资源、王爵、皇亲及相互关系 |
 | [制度与礼法](world/institutions.md) | 官制、科举、财赋、司法、婚配 |
 | [地理与生活](world/geography.md) | 两京、江南、交通、物价、日常生活 |
-| [承宁九年旧案](world/chengning-nine-case.md) | 当堂指证、税案与通敌指控、责任及知情边界；含未公开信息 |
+| [承宁九年旧案](world/chengning-nine-case.md) | 新版：会审未开、张氏强硬保人、五王一致；含知情边界 |
 | [承宁十年出生的孩子](characters/child-chengning-ten.md) | 独立家事背景 v1.2；乡间寄养及知情边界 |
-| [张锦钰家眷与私生活](characters/zhang-jinyu-household.md) | v1.1；沈清蘅、柳莺儿、许静姝、秦小满、张承安及家庭关系 |
+| [张昭家眷与私生活](characters/zhang-jinyu-household.md) | v1.1；沈清蘅、柳莺儿、许静姝、秦小满、张承安及家庭关系 |
 
 ## 史料参考
 
