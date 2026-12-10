@@ -12,6 +12,7 @@
 - [中央军队编制](world/central-army-v2.md)：十六卫、两司、五军直属及专项军队、折冲府、团练民兵和兵额统计口径（v1.1）。
 - [地方军政及行政区划](world/local-government-v2.md)：未特设部分直接依唐制，开国军府及军财权限（v1.1）。
 - [六帝编年与皇室谱系](world/imperial-chronology-v2.md)：太祖至承宁六帝名讳、年号、继统、政绩，承宁十二年为煜历120年（授权拟定 v1.0）。
+- [承宁现行官制、朝臣与军财制度](world/chengning-institutions-v2.md)：承宁十二年主要中枢官员、十六卫两司、特殊差遣、地方兵额及财赋分工、会审前旧案处置（授权补设 v1.0）。
 - [承宁朝皇室、五王八公及朝局](world/chengning-court-v2.md)：当前皇室储位、当代五王八公、张昭近亲谱系与承宁九年五王联合保人。
 - [高宗改制与明宗继统](world/gaozong-mingzong-reforms-v2.md)：宋式机构增设、齐王继位与新旧官制叠加、冗官冗员。
 
