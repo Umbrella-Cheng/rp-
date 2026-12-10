@@ -24,7 +24,8 @@
 | --- | --- |
 | [RP 参考规范](rules/rp-guidelines.md) | 主持规则、玩家权限、叙事与连续性 |
 | [张昭](characters/zhang-jinyu.md) | 玩家主角二十二岁，永安王世子 |
-| [陆令仪](characters/lu-lingyi.md) | 重要 NPC 开局档案 v1.5；开局十八岁（已确认），陆令仪姓名已在正式RP中使用 |
+| [陆令仪](characters/lu-lingyi.md) | 十八岁，陆氏幼女，家族事务与旧案 |
+| [五王八公人物名录](characters/nobles/README.md) | 当代十三位王府及国公府家主的独立档案 |
 | [张氏宗亲](characters/zhang-clan.md) | 张怀、西宁王张钧、王妃裴淑和、张振及王府宗支 |
 | [陆氏母家](characters/lu-clan.md) | 陆长庆、母亲、三位兄长、皇后与青黛 |
 | [军政体系](world/military-government.md) | 两支王府、扬州大都督府、楚州、西陲军镇及军政差遣 |
