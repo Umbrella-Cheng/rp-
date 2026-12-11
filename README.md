@@ -28,7 +28,8 @@
 | [RP 参考规范](rules/rp-guidelines.md) | 主持规则、玩家权限、叙事与连续性 |
 | [张昭](characters/zhang-jinyu.md) | 玩家主角二十二岁，永安王世子 |
 | [陆令仪](characters/lu-lingyi.md) | 二十二岁，陆氏幼女，家族事务与旧案 |
-| [五王八公人物名录](characters/nobles/README.md) | 当代十三位王府及国公府家主的独立档案 |
+| [五王八公人物名录](characters/nobles/README.md) | 当代十三位家主的官爵、履历、家庭、性情与产业 |
+| [五王八公家庭、姻亲及交游](characters/nobles/households.md) | 十三府家眷、同辈人物与产业总览 |
 | [张昭与陆令仪交往经历](characters/zhang-lu-relationship.md) | 成年相识、情愫、税案决裂、江南三年及关系现状 |
 | [张昭世子地位、产业与随从](characters/zhang-zhao-estate.md) | 世子礼遇、私产、用度、护卫与贴身随员 |
 | [江淮张氏产业账册](characters/zhang-clan-estates.md) | 两王府、祖祠公产、张谦本房及世子私产与收支 |
