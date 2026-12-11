@@ -4,6 +4,9 @@
 
 ## 世界设定
 
+- [承宁十二年国计簿](world/chengning-national-accounts.md)：户田籍、岁入、留州留镇上供、军费及全年预算。
+- [五王八公食邑、实封与禄俸](world/noble-fiscal-grants.md)：开国封册、各府现行待遇及实际官俸。
+
 - [剧情状态](story/reset-v2.md)：承宁十二年开局前。
 - [政治设定索引](world/politics-v2-draft.md)：政治史、官制与当朝人物。
 - [开国史与五王初封](world/founding-v2.md)：萧文远、四国归一、首代五王与功绩。
@@ -28,6 +31,7 @@
 | [五王八公人物名录](characters/nobles/README.md) | 当代十三位王府及国公府家主的独立档案 |
 | [张昭与陆令仪交往经历](characters/zhang-lu-relationship.md) | 成年相识、情愫、税案决裂、江南三年及关系现状 |
 | [张昭世子地位、产业与随从](characters/zhang-zhao-estate.md) | 世子礼遇、私产、用度、护卫与贴身随员 |
+| [江淮张氏产业账册](characters/zhang-clan-estates.md) | 两王府、祖祠公产、张谦本房及世子私产与收支 |
 | [张氏宗亲](characters/zhang-clan.md) | 张怀、西宁王张钧、王妃裴淑和、张振及王府宗支 |
 | [陆氏母家](characters/lu-clan.md) | 陆长庆、母亲、三位兄长、皇后与青黛 |
 | [军政体系](world/military-government.md) | 两支王府、扬州大都督府、楚州、西陲军镇及军政差遣 |
