@@ -47,6 +47,8 @@
 
 ## 史料参考
 
+- [《红楼梦》世家经济、月例与产业参考](references/hongloumeng-household-economy.md)
+
 - [唐代田制、庄园、食实封与国家财赋考据](references/tang-land-and-fiscal-economy.md)
 - [唐代货币、物价与购买力考据](references/tang-purchasing-power.md)
 
