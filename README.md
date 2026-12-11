@@ -34,6 +34,7 @@
 | [煜朝总纲](world/dynasty.md) | 朝代、皇室、年代与政治体制 |
 | [五大家族](world/families.md) | 世家资源、王爵、皇亲及相互关系 |
 | [制度与礼法](world/institutions.md) | 官制、科举、财赋、司法、婚配 |
+| [庄田、封邑与财赋](world/land-and-fiscal-economy.md) | 农业产量、租佃、世家产业、实封及军费核算 |
 | [货币、物价与购买力](world/currency-and-prices.md) | 粮价、工钱、消费、钱帛结算与贵族用度 |
 | [地理与生活](world/geography.md) | 两京、江南、交通、物价、日常生活 |
 | [承宁九年旧案](world/chengning-nine-case.md) | 会审未开、张氏强硬保人、五王一致；含知情边界 |
@@ -42,6 +43,7 @@
 
 ## 史料参考
 
+- [唐代田制、庄园、食实封与国家财赋考据](references/tang-land-and-fiscal-economy.md)
 - [唐代货币、物价与购买力考据](references/tang-purchasing-power.md)
 
 - [唐宋史料索引与考据方法](references/README.md)
