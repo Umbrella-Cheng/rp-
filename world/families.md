@@ -41,3 +41,5 @@
 ## 五、张氏与裴氏
 
 西宁王张钧为张昭亲伯父，永安王妃裴淑和出身河东裴氏支房。详见[张氏宗亲](../characters/zhang-clan.md)及[陆氏母家](../characters/lu-clan.md)。
+
+张氏两王府及近支核心田产合计161400亩，各房私产净收益平年合计79820贯等值（不含官爵给付和内部拨款）。细账见[江淮张氏产业账册](../characters/zhang-clan-estates.md)；诸王公实封及爵禄见[勋贵封册](noble-fiscal-grants.md)。
