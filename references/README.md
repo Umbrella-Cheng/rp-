@@ -40,3 +40,7 @@
 ## 四、与煜朝的衔接
 
 初步对照详见 [官制与财赋核查笔记](tang-song-institutions.md)。原始世界基准见 [world/](../world/)。
+
+## 货币与物价
+
+[唐代货币、物价与购买力考据](tang-purchasing-power.md)：粮价、绢价、工钱与百官料钱。
