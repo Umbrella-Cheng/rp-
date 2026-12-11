@@ -114,3 +114,5 @@
 - [《唐代的雇佣劳动》](https://www11.ihp.sinica.edu.tw/storage/w2_file/3697mEMrVrN.pdf)，尤其正文429—430页。
 
 本次两份研究论文取得网页文本，PDF页图未能载入；关键价格与雇工记录另有上列古籍文字互证。煜朝具体物价见[货币与物价](../world/currency-and-prices.md)。
+
+农业产量、租佃、庄田、实封与国家财政的详细史料见[唐代田制、庄园、食实封与国家财赋考据](tang-land-and-fiscal-economy.md)。
