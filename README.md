@@ -34,12 +34,15 @@
 | [煜朝总纲](world/dynasty.md) | 朝代、皇室、年代与政治体制 |
 | [五大家族](world/families.md) | 世家资源、王爵、皇亲及相互关系 |
 | [制度与礼法](world/institutions.md) | 官制、科举、财赋、司法、婚配 |
+| [货币、物价与购买力](world/currency-and-prices.md) | 粮价、工钱、消费、钱帛结算与贵族用度 |
 | [地理与生活](world/geography.md) | 两京、江南、交通、物价、日常生活 |
 | [承宁九年旧案](world/chengning-nine-case.md) | 会审未开、张氏强硬保人、五王一致；含知情边界 |
 | [承宁十年出生的孩子](characters/child-chengning-ten.md) | 独立家事背景 v1.2；乡间寄养及知情边界 |
 | [张昭家眷与私生活](characters/zhang-jinyu-household.md) | v1.1；沈清蘅、柳莺儿、许静姝、秦小满、张承安及家庭关系 |
 
 ## 史料参考
+
+- [唐代货币、物价与购买力考据](references/tang-purchasing-power.md)
 
 - [唐宋史料索引与考据方法](references/README.md)
 - [官制与财赋初步核查](references/tang-song-institutions.md)
